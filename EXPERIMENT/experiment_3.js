@@ -1,5 +1,5 @@
 const http = require('http');
-const PORT = 3000;
+const PORT = 3002;
 const server = http.createServer((req, res) => {
 
     //set status code and headers
@@ -8,7 +8,7 @@ const server = http.createServer((req, res) => {
     res.setHeader('X-Powered-By', 'Node.js');
 
     //send response
-    res.end('Hello, World! This is a simple HTTP server built with Node.js.\n');
+    res.end('Hello, World \n');
 });
 
 // Start the server and listen on the specified port
